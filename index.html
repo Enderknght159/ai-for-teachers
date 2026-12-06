@@ -897,8 +897,9 @@ body.ov-open .topbar,body.ov-open .dock{opacity:0;pointer-events:none}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 </style>
+<link rel="stylesheet" href="redesign.css">
 </head>
-<body>
+<body class="redesign">
 <div class="bg" aria-hidden="true">
   <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
 </div>
@@ -976,16 +977,14 @@ body.ov-open .topbar,body.ov-open .dock{opacity:0;pointer-events:none}
         </div>
         <div class="cover-hint reveal" style="--d:.38s"><kbd>←</kbd><kbd>→</kbd><span>للتنقل</span></div>
       </div>
-      <div class="cover-orb reveal" style="--d:.16s">
-        <div class="orb-wrap" id="coverOrb">
-          <div class="orb-ring r1"></div>
-          <div class="orb-ring r2"></div>
-          <div class="orb-orbit"><span class="orb-dot"></span></div>
-          <div class="orb-orbit o2"><span class="orb-dot"></span></div>
-          <div class="orb"></div>
-          <span class="orb-chip c1" dir="ltr">HTML</span>
-          <span class="orb-chip c2" dir="ltr">RTL</span>
-          <span class="orb-chip c3" dir="ltr">AI</span>
+      <div class="cover-file reveal" style="--d:.16s" aria-hidden="true">
+        <div class="file-tab">ملف المعلّم</div>
+        <div class="file-sheet">
+          <div class="file-label">المحاضرة النهائية / ٢٥ شريحة</div>
+          <div class="file-big">أدوات</div>
+          <div class="file-rule"></div>
+          <div class="file-lines"><span></span><span></span><span></span><span></span></div>
+          <div class="file-stamp">جاهز</div>
         </div>
       </div>
     </div>
